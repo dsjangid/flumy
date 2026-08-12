@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: var(--font-space), sans-serif;
+    background-color: #C2CFB8;
+    color: #1C1E22;
+  }
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: var(--font-space), sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Tubik Dribbble 26787072 Exact Multi-Color Tokens */
+.bg-tubik-canvas {
+  background-color: #C2CFB8;
+}
+
+.bg-tubik-dark {
+  background-color: #1C1E22;
+}
+
+.bg-tubik-card {
+  background-color: #24272D;
+}
+
+/* Multi-color bento blocks from screenshots */
+.bg-tubik-coral {
+  background-color: #FF5A43;
+}
+
+.bg-tubik-lavender {
+  background-color: #5956FF;
+}
+
+.bg-tubik-yellow {
+  background-color: #FFC843;
+}
+
+.bg-tubik-mint {
+  background-color: #94E6E6;
+}
+
+/* Card Stack 3D Depth Layer Offsets */
+.card-stack-back-1 {
+  transform: translateY(10px) scale(0.95);
+  opacity: 0.75;
+}
+
+.card-stack-back-2 {
+  transform: translateY(20px) scale(0.9);
+  opacity: 0.45;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3A3F47;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #525866;
+}
+
+/* Smooth tab transitions */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tab-enter {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Mobile bottom nav safe area */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 8px);
+}
+
+/* Bento card hover lift */
+.bento-hover {
+  transition: transform 0.2s ease;
+}
+.bento-hover:hover {
+  transform: translateY(-4px);
+}
